@@ -1,0 +1,19 @@
+.bg1{
+    background-color: orange;
+    width: 800px;
+    height: 250px;
+}
+.bg2{
+    background-color: white;
+    width: 800px;
+    height: 250px;
+}
+.bg3{
+    background-color:green;
+    width: 800px;
+    height: 250px;
+}
+.center{
+    display: flex;
+    
+}
